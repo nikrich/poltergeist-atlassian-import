@@ -1,0 +1,9 @@
+{
+  "id": "atlassian-import",
+  "name": "Atlassian Import",
+  "version": "0.1.0",
+  "description": "Browse and import Jira issues and Confluence pages into your vault",
+  "apiVersion": 1,
+  "icon": "download",
+  "entry": { "renderer": "dist/renderer.mjs" }
+}
